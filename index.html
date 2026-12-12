@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hakeem Shindy</title>
   <meta name="description" content="Personal site of Hakeem Shindy, Stanford University, economics &amp; electrical engineering." />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
 </head>
 <body>
   <main class="page">
@@ -29,11 +29,10 @@
       <h2>About</h2>
       <p>
         My undergraduate degree is in economics, and I'll be pursuing an accelerated master's in
-        electrical engineering. My interests span many areas. Recently I've worked on ECG adapters,
-        cricket prediction models, Markowitz-based portfolio construction, and molecular generation
-        pipelines for discovering new photoswitches. If you have any questions or cool projects
-        you'd like to collaborate on, feel free to reach out at
-        <a href="mailto:hshindy@stanford.edu">hshindy@stanford.edu</a>.
+        electrical engineering. My interests span many areas. Recently I've worked on how prediction
+        markets price Federal Reserve decisions, light-switchable drugs, single-lead ECGs, and cricket
+        prediction models. If you have any questions or cool projects you'd like to collaborate on,
+        feel free to reach out at <a href="mailto:hshindy@stanford.edu">hshindy@stanford.edu</a>.
       </p>
       <p>
         Outside of work, I love most sports. The three I enjoy most are beach volleyball, soccer, and
@@ -48,22 +47,34 @@
       <h2>Projects</h2>
 
       <article class="project">
-        <p class="project-title"><strong>Markowitz Engine</strong>, <em>Finance &amp; Optimization</em></p>
+        <p class="project-title"><strong>Prediction Markets and Monetary Policy</strong>, <em>Economics</em></p>
         <p>
-          An interactive walk-forward portfolio optimizer running entirely in the browser. Choose from
-          242 equities and ETFs across 17 sectors including bonds, gold, and commodities. Tune risk
-          aversion, James-Stein shrinkage, and rebalance frequency, then run a full backtest with
-          performance charts, a weights heatmap, and forecast accuracy diagnostics.
-          <a href="markowitz.html">Launch</a>
+          Academic research asking whether prediction markets like Kalshi and Polymarket say anything
+          about FOMC decisions that fed funds futures do not. Using forecast-encompassing regressions
+          over the meetings these markets priced, I find the answer turns almost entirely on how the
+          futures forecast is built. I have since extended the study to inflation markets, where the
+          benchmark is a survey of economists rather than a traded contract.
         </p>
       </article>
 
       <article class="project">
-        <p class="project-title"><strong>Molecular Generation for Photoswitches</strong>, <em>Computational Chemistry &amp; RL</em></p>
+        <p class="project-title"><strong>Photoswitches and Photopharmacology</strong>, <em>Computational Chemistry</em></p>
         <p>
           Used REINVENT 4, AstraZeneca's deep generative chemistry framework, to discover novel
           photoswitch candidates, steering molecular exploration with reinforcement learning guided by
-          DFT-computed optical switching properties.
+          DFT-computed optical switching properties. More recently I have turned to photopharmacology,
+          converting pyrazolone-based drugs into photoswitches and docking them with AutoDock Vina to
+          see how binding affinity changes between the two light states.
+        </p>
+      </article>
+
+      <article class="project">
+        <p class="project-title"><strong>Single-Lead ECG Adapters</strong>, <em>Cardiac Monitoring</em></p>
+        <p>
+          A project attempting to improve the performance of single-lead ECGs. We trained a variety of
+          different adapters to map from the single-lead to the twelve-lead latent space, and saw
+          improvements in real time as patient-level ischemia detection climbed from 0.74 to 0.83.
+          <a href="https://medium.com/@hshindy/single-lead-qt-estimation-cardiac-monitoring-from-a-watch-people-already-own-a55547704bab" target="_blank" rel="noopener">Read&nbsp;more</a>
         </p>
       </article>
 
